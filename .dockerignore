@@ -1,0 +1,8 @@
+.env
+data/
+node_modules/
+.git
+.claude
+*.md
+.env.production
+samples

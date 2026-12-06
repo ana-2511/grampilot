@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="app">
+<header class="topbar">
+  <a class="logo" href="/app"><i></i><span id="app-name">GramPilot</span></a>
+  <nav id="nav" class="tabbar" aria-label="Main">
+    <a href="#home"><span class="ico">▶</span>My week</a>
+    <a href="#leads"><span class="ico">✉</span>Comment → DM</a>
+    <a href="#connect"><span class="ico">⚡</span>Connect</a>
+    <a href="#plan"><span class="ico">★</span>Plan</a>
+    <a href="#admin" id="nav-admin" class="hidden"><span class="ico">⚙</span>Admin</a>
+  </nav>
+  <div class="who"><span id="who"></span><button class="sm" id="logout">Log out</button></div>
+</header>
+<main class="main2" id="main"></main>
+
+<dialog id="reel-dlg" class="wide">
+  <h2>Write my own reel</h2>
+  <p class="muted small" style="margin:-8px 0 14px">Type the words. We turn them into a video in your colours.</p>
+  <form id="reel-form">
+    <div class="field"><label for="r-hook">Opening line (the hook)</label><input id="r-hook" maxlength="90" placeholder="3 mistakes every beginner makes" required></div>
+    <div class="field"><label for="r-p1">Point 1</label><input id="r-p1" maxlength="70" required></div>
+    <div class="field"><label for="r-p2">Point 2</label><input id="r-p2" maxlength="70"></div>
+    <div class="field"><label for="r-p3">Point 3</label><input id="r-p3" maxlength="70"></div>
+    <div class="error" id="reel-error" role="alert"></div>
+    <div class="row"><button class="primary" type="submit">Make the video</button><button type="button" data-close>Cancel</button></div>
+  </form>
+</dialog>
+
+<dialog id="edit-dlg" class="wide">
+  <h2>Edit this reel</h2>
+  <form id="edit-form">
+    <div class="field"><label for="e-when">Post on</label><input id="e-when" type="datetime-local"></div>
+    <div class="field"><label for="e-caption">Caption</label><textarea id="e-caption" rows="9" maxlength="2200"></textarea></div>
+    <div class="error" id="edit-error" role="alert"></div>
+    <div class="row"><button class="primary" type="submit">Save</button><button type="button" data-close>Cancel</button></div>
+  </form>
+</dialog>
+<dialog id="ask-dlg">
+  <form method="dialog">
+    <p id="ask-text" style="font-size:17px;font-weight:600;margin-bottom:20px"></p>
+    <div class="row"><button class="primary" id="ask-ok" value="ok">Yes</button><button value="">Cancel</button></div>
+  </form>
+</dialog>
+<div id="toast" role="status"></div>
+<script src="/app.js"></script>
+</body>
+</html>

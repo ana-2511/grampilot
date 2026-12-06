@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GramPilot: Instagram on autopilot</title>
+<meta name="description" content="Plan posts, auto-publish to Instagram and turn comments into DMs. Works inside Claude and other AI assistants through MCP.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <a class="logo" href="/"><i></i><span data-app-name>GramPilot</span></a>
+    <div class="row">
+      <a href="#pricing" class="btn ghost" style="border-color:transparent">Pricing</a>
+      <button data-auth="login">Log in</button>
+      <button class="primary" data-auth="signup">Start free</button>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div>
+      <h1>Your Instagram, <em>running itself.</em></h1>
+      <p class="lead">Tell it your niche once. It writes a week of reels, makes the videos in your colours, posts one every day and sends every commenter your link by DM.</p>
+      <div class="row">
+        <button class="primary" data-auth="signup">Start free</button>
+        <a class="btn" href="#how">See how it works</a>
+      </div>
+      <p class="small muted" style="margin-top:14px">Post your first reel free. No card needed. Uses Instagram's official API.</p>
+    </div>
+    <div class="mock" aria-hidden="true">
+      <div class="line"><span class="av"></span><div><b>priya.bakes</b>GUIDE please!! 😍</div></div>
+      <div class="line"><span class="av me"></span><div><b>you · auto-reply</b>Sent! Check your DMs 💌</div></div>
+      <div class="line"><span class="av me"></span><div><b>you · DM</b>Here's the free guide: yourbrand.com/guide</div></div>
+      <div class="line"><span class="av"></span><div><b>Next post</b>Tomorrow 6:30 pm · approved ✓</div></div>
+    </div>
+  </div>
+
+  <section id="how">
+    <h2>Four jobs, done for you</h2>
+    <p class="muted">Everything a social media manager does every week, without the weekly effort.</p>
+    <div class="grid">
+      <div class="card feature"><div class="num">01</div><h3>Reels made for you</h3><p class="muted">Seven reels a week, written for your niche and turned into videos in your brand colours. No filming, no editing.</p></div>
+      <div class="card feature"><div class="num">02</div><h3>Daily autopilot</h3><p class="muted">Flip one switch and a reel goes out every day at your time. Or keep it off and approve each one with a tap.</p></div>
+      <div class="card feature"><div class="num">03</div><h3>Every reel collects leads</h3><p class="muted">Each reel ends with your keyword. Whoever comments it gets your link by DM in seconds, wired up for you.</p></div>
+      <div class="card feature"><div class="num">04</div><h3>It learns what works</h3><p class="muted">It checks which of your reels got the most likes and comments, and next week leans towards those. Also runs from inside Claude.</p></div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <h2>Simple pricing</h2>
+    <p class="muted">Start free. Upgrade when it is earning for you. Cancel any time.</p>
+    <div class="grid" id="plans"></div>
+  </section>
+
+  <footer><span data-app-name>GramPilot</span> is not affiliated with Instagram or Meta. Instagram is a trademark of Meta Platforms, Inc.</footer>
+</div>
+
+<dialog id="auth">
+  <h2 id="auth-title">Create your account</h2>
+  <form id="auth-form">
+    <div class="field" id="email-wrap"><label for="email">Email</label><input id="email" type="email" autocomplete="email" required></div>
+    <p class="muted small hidden" id="auth-help" style="margin:-8px 0 14px"></p>
+    <div class="field" id="pw-wrap"><label for="password" id="pw-label">Password</label><input id="password" type="password" minlength="8" required>
+      <p class="small" style="margin-top:6px"><a href="#" id="auth-forgot" class="hidden">Forgot password?</a></p></div>
+    <details class="field" id="owner-wrap"><summary class="small muted">I have an owner setup code</summary>
+      <input id="owner-code" type="text" autocomplete="off" style="margin-top:8px" aria-label="Owner setup code"></details>
+    <div class="error" id="auth-error" role="alert"></div>
+    <p class="small" id="auth-done" role="status" style="color:var(--ok);font-weight:600"></p>
+    <div class="row">
+      <button class="primary grow" type="submit" id="auth-submit">Create account</button>
+      <button type="button" id="auth-close">Cancel</button>
+    </div>
+    <p class="small muted" style="margin-top:14px"><a href="#" id="auth-switch">Already have an account? Log in</a></p>
+  </form>
+</dialog>
+<script src="/landing.js"></script>
+</body>
+</html>
